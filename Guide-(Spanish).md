@@ -118,7 +118,7 @@ Y añadimos una nueva tarea:
 ```python
 @task
 def tercera_tarea():
-    run('sudo /etc/shadow')
+    sudo('cat /etc/shadow')
 ```
 
 `fab -H app-admin@localhost:2020 mistareas.tercera_tarea`
