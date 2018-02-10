@@ -7,7 +7,7 @@ Probablemente os estéis preguntando por qué no usar para esto una herramienta 
 
 La ventaja de Fabric es que no necesita ningún tipo de configuración para funcionar. En el momento en el que lo instalemos, podemos empezar a gestionar cualquier máquina a la que tengamos acceso a través de SSH, bien una a una, o varias (en serie o en paralelo).
 
-Para esta pequeña presentación, he creado dos contenedores docker basados CentOS6, y dos basados en CentOS7 que están ejecutando SSH en los puertos 2020 a 2023.
+Para esta pequeña presentación, he creado un contenedor docker basado en CentOS6, y otro basado en CentOS7 que están ejecutando SSH en los puertos 2020 y 2021 respectivamente.
 
 # INSTALACIÓN
 
@@ -29,13 +29,19 @@ Esto permite ejecutar comandos directamente contra una o varias máquinas.
 
 # EJEMPLOS BÁSICOS
 
-Por ejemplo, contra dos de mis contenedores:
+Por ejemplo, contra dos de mis contenedores, ver la versión de CentOS:
 
-`fab -H app-admin@localhost:2020,app-admin@localhost:2021 -- 'ip addr show eth0'`
+`fab -H app-admin@localhost:2020,app-admin@localhost:2021 -- 'cat /etc/redhat-release'`
+
+U obtener las IPs:
+
+`fab -H app-admin@localhost:2020,app-admin@localhost:2021 -- 'ip addr show'`
 
 O, si en lugar de querer las tareas ejecutadas en serie, lo quiero en paralelo (útil cuando tenemos muchas máquinas), usamos el parámetro -P
 
 `fab -P -H app-admin@localhost:2020,app-admin@localhost:2021 -- 'ip addr show eth0'`
+
+(No demasiado útil si lo que queremos es ver información, pero mucho mas útil si deseamos ejecutar acciones).
 
 # TAREAS: INTRODUCCIÓN
 
