@@ -125,7 +125,7 @@ def tercera_tarea():
 
 Como podéis imaginar, fabric permite muchas más cosas.
 
-Se pueden enviar y recibir ficheros, emplear sudo para ejecutar comandos como otros usuarios (no solo superusuario), ejecutar comandos locales.... y por supuesto acabar combinando todo esto con cualquier otro código en Python.
+Se pueden enviar y recibir ficheros, emplear sudo para ejecutar comandos como otros usuarios (no solo superusuario), ejecutar comandos locales, emplear configuraciones de SSH... y por supuesto acabar combinando todo esto con cualquier otro código en Python.
 
 Por ejemplo, en el pasado usé fabric para configurar rápidamente clusters de varias máquinas que únicamente requerían descargar un paquete con wget, descomprimirlo y ejecutar un programa. Una vez hecho esto, sacaba todos los datos del sistema y los insertaba en una base de datos que luego era usada por una aplicación web para mostrar los clusters activos y sus características.
 
