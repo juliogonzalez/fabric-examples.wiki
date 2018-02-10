@@ -70,7 +70,7 @@ Y creamos nuestra primera tarea:
 ```python
 @task
 def primera_tarea():
-    `run('ip addr show eth0')
+    run('ip addr show eth0')
 ```
 
 Guardamos, y la probamos:
