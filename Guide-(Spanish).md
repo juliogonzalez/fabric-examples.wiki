@@ -89,8 +89,9 @@ O también podríamos hacer una función más genérica a la que podamos indicar
 
 `vim mistareas.py`
 
-```python@task
-def segunda_tarea(dev=eth0):
+```python
+@task
+def segunda_tarea(dev='eth0'):
     run('ip addr show %s' % dev)
 ```
 
