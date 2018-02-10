@@ -29,7 +29,7 @@ Esto permite ejecutar comandos directamente contra una o varias máquinas.
 
 # EJEMPLOS BÁSICOS
 
-Por ejemplo, contra dos de mis contenedores, ver la versión de CentOS:
+Por ejemplo ver la versión de CentOS de los dos contenedores:
 
 `fab -H app-admin@localhost:2020,app-admin@localhost:2021 -- 'cat /etc/redhat-release'`
 
