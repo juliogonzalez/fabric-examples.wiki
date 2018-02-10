@@ -121,6 +121,8 @@ def tercera_tarea():
     run('sudo /etc/shadow')
 ```
 
+`fab -H app-admin@localhost:2020 mistareas.tercera_tarea`
+
 Como podéis imaginar, fabric permite muchas más cosas.
 
 Se pueden enviar y recibir ficheros, emplear sudo para ejecutar comandos como otros usuarios (no solo superusuario), ejecutar comandos locales.... y por supuesto acabar combinando todo esto con cualquier otro código en Python.
